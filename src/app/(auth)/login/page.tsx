@@ -51,7 +51,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             <LoginForms next={sp.next} lang={lang} />
           </div>
         </div>
-        <p className="mt-6 text-center text-xs text-white/55 [text-shadow:0_1px_2px_rgb(0_0_0/0.6)]">Secure sign-in · {school.name}</p>
+        <p className="mt-6 text-center text-xs text-white/55 [text-shadow:0_1px_2px_rgb(0_0_0/0.6)]">Secure sign-in · {school.name} · Powered by <a href="https://edgevyn.com/" target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-white/80">Edgevyn</a></p>
       </div>
     </div>
   );
